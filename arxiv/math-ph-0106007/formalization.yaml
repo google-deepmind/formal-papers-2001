@@ -1,0 +1,119 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-math-ph-0106007"
+  description: "Lean 4 formalization of \"Classifying Spinor Structures\" (arxiv:math-ph/0106007)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Classifying Spinor Structures"
+    authors:
+      - "Kim Morrison"
+    id: "arxiv:math-ph/0106007"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "participated"
+    year: 2001
+    url: "https://arxiv.org/abs/math-ph/0106007"
+    source_category: "arxiv"
+    arxiv: "math-ph/0106007"
+    arxiv_version: "v2"
+    submitted_date: "2001-06-10"
+    updated_date: "2026-11-30"
+
+classification:
+  arxiv:
+    - "math-ph"
+    - "math.DG"
+    - "math.MP"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  scope: "Full formalization of all self-contained results across Sections 1-14 and Appendices A-C of arXiv:math-ph/0106007v2 (31 modules, 20,054 lines), omitting only unproved external-literature citations (ODE horizontal lift existence Prop 5.4, smooth homotopy approximation Props 6.5-6.6, Stiefel-Whitney w2 Prop 7.14, Pontryagin/Steenrod obstruction Props 10.1-10.2, and general n >= 5 / SO0(p,q) table in App A.2)."
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.arxiv_math_ph_0106007.exists_spinorStructure_iff"
+      file: "Papers/arxiv_math_ph_0106007/SpinorClassification.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.spinorStructuresEquivCohomology"
+      file: "Papers/arxiv_math_ph_0106007/SpinorClassification.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.lorentzSpinorStructuresEquivCohomologyZMod2"
+      file: "Papers/arxiv_math_ph_0106007/SpinorClassification.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.reduction_exists_spinorStructure_iff"
+      file: "Papers/arxiv_math_ph_0106007/ReductionInvariance.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.reductionSpinorStructuresEquiv"
+      file: "Papers/arxiv_math_ph_0106007/ReductionInvariance.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.lorentz_spinorStructure_iff_orientedFrame"
+      file: "Papers/arxiv_math_ph_0106007/MetricIndependence.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.lorentzSpinorStructuresEquivOrientedFrame"
+      file: "Papers/arxiv_math_ph_0106007/MetricIndependence.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.trivialBundle_spinorStructure_trivial_iff_realisable"
+      file: "Papers/arxiv_math_ph_0106007/BundleClassification.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.geroch_lorentz_iff_parallelisable"
+      file: "Papers/arxiv_math_ph_0106007/BundleClassification.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.exists_principalConnectionForm"
+      file: "Papers/arxiv_math_ph_0106007/PrincipalConnections.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.PrincipalConnectionForm.extendOfReduction"
+      file: "Papers/arxiv_math_ph_0106007/ConnectionExtensions.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.covariantDeriv_invariantAssociatedSection"
+      file: "Papers/arxiv_math_ph_0106007/CovariantDerivatives.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.metric_connection_iff_so_valued"
+      file: "Papers/arxiv_math_ph_0106007/MetricConnections.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.worldTensor_spinor_covariantDeriv_compat"
+      file: "Papers/arxiv_math_ph_0106007/SpinorCovariantDerivatives.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.isConnectionForm_lift_iff"
+      file: "Papers/arxiv_math_ph_0106007/SpinorConnections.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.PrincipalConnectionForm.pushDown"
+      file: "Papers/arxiv_math_ph_0106007/SpinorConnections.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.twistedTrivial_connectionForm_apply"
+      file: "Papers/arxiv_math_ph_0106007/SpinorConnections.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.rhoLorentz_isCoveringMap"
+      file: "Papers/arxiv_math_ph_0106007/LorentzCovering.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.dirac_gamma_iff_spinor"
+      file: "Papers/arxiv_math_ph_0106007/SpinorAlgebraAndDirac.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_ph_0106007.fundamentalGroupLorentzSO0MulEquiv"
+      file: "Papers/arxiv_math_ph_0106007/LieGroupTopology.lean"
+      sorry_count: 0
+
+review:
+  status: "agent-reviewed"
